@@ -1,6 +1,6 @@
 {
   "name": "brbr_brbr_app",
-  "version": "0.0.20261228173623",
+  "version": "0.0.20261229154110",
   "exports": {
     "node": {
       "import": "./node.mjs",
